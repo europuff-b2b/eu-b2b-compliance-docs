@@ -1,0 +1,13 @@
+site_name: EuroPuff B2B — EU Supply & Compliance Docs
+site_url: https://eu-b2b-compliance-docs.readthedocs.io/
+site_description: Technical documentation for Shenzhen-to-EU UN38.3 Air DDP logistics, EU-CEG TPD 2ml rules, Dual-Mesh 0.8Ω QC, and 25-language European B2B procurement.
+repo_url: https://github.com/europuff-b2b/eu-b2b-compliance-docs
+theme:
+  name: readthedocs
+
+nav:
+  - Overview & Architecture: index.md
+  - UN38.3 Air DDP Logistics: un383-air-ddp.md
+  - EU-CEG & TPD 2ml Compliance: eu-ceg-tpd-2ml.md
+  - Dual-Mesh QC & 48h RMA: dual-mesh-aql-qc.md
+  - 25-Language EU Corridors: regional-eu-corridors.md
